@@ -21,7 +21,7 @@ Thumbs.db
 # Output files (generated)
 output/*.csv
 
-# Coverage reports
+# Coverage reportss
 htmlcov/
 .coverage
 
